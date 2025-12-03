@@ -1,0 +1,1 @@
+ /Users/amauryhernandez/Downloads/floreriaExpressapp/.dart_tool/flutter_build/f5960aa78bb9a592831ebeea6451f1e7/native_assets.json: 

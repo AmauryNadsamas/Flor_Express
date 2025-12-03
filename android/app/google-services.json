@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "256990726537",
+    "project_id": "florexpress-691ab",
+    "storage_bucket": "florexpress-691ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256990726537:android:c0804ca81b5c945c0c7958",
+        "android_client_info": {
+          "package_name": "com.example.floreriaexpressapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "256990726537-83bfs06ugjl6169efsabdo1b7tbbd2c1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.floreriaexpressapp",
+            "certificate_hash": "8febab0ebbea4e0e45521ff2a65d603c14b067b8"
+          }
+        },
+        {
+          "client_id": "256990726537-2gor6i58vkovelrjop186cn1kcvof1tm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfb0X2lDGO5zUOFHDO-cpSpuMMFoz3yxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "256990726537-2gor6i58vkovelrjop186cn1kcvof1tm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "256990726537-u9lbv60860bbkpd96p0romef6lkoud3k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.floreriaexpressapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
